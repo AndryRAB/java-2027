@@ -19,6 +19,12 @@ java -cp out/cours Main
 
 Dans `GestionProcedurale`, le tri des seules moyennes est volontaire. Repérez la note de Rakoto avant et après ce tri, puis comparez avec l’affichage de `Main` qui utilise la classe `Etudiant`.
 
+## TP 01 — Crible d’Ératosthène
+
+[Énoncé du TP](tp/01/TP-JAVA-01.pdf)
+
+Lisez le programme et prédisez son affichage. Saisissez-le dans votre IDE sous le nom `CribleDEratosthene.java`, puis exécutez-le pour plusieurs valeurs de `n`. Dans votre cahier, expliquez le fonctionnement du crible et commentez sa rapidité.
+
 ## TP 02 — Du diagramme UML à la classe Java
 
 [Énoncé du TP](tp/02/TP-JAVA-02.pdf) · [Fichiers de départ](tp/02/src/)
